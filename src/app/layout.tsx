@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "APPLIED SOLUTIONS eXPERTS (APX) is a Kenyan technology and innovation company helping institutions, businesses and the next generation use technology to learn, build, solve and grow.",
+    "APPLIED SOLUTIONS eXPERTS (APX) is a Kenyan technology and innovation company helping institutions and businesses use technology to learn,build,solve and grow",
 
   applicationName: siteConfig.abbreviation,
 
