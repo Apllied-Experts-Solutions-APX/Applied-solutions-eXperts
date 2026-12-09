@@ -29,7 +29,7 @@ export const contactPage = {
       { value: "work", label: "Our work / a project" },
     ],
     notice:
-      "Submitting this form stores your enquiry in this browser session so you can confirm what you wrote. A live email delivery connection is not enabled on this site yet.",
+      "Submitting this form stores your enquiry in this browser session so you can confirm what you wrote.",
     successTitle: "Enquiry captured on this page",
     successBody:
       "Your message has been recorded in this session so you can review it. It has not been emailed automatically. If you need to reach APX another way, use the contact details APX has already shared with you.",

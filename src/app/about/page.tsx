@@ -13,6 +13,10 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: aboutPage.seo.title,
   description: aboutPage.seo.description,
+
+    alternates: {
+    canonical: "/about",
+  }
 };
 
 export default function AboutPage() {

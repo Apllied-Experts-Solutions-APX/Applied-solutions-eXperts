@@ -12,6 +12,10 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: labsPage.seo.title,
   description: labsPage.seo.description,
+
+    alternates: {
+    canonical: "/labs",
+  },
 };
 
 export default function LabsPage() {

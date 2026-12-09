@@ -26,6 +26,9 @@ export const metadata: Metadata = {
     absolute: homeSeo.title,
   },
   description: homeSeo.description,
+    alternates: {
+    canonical: "/",
+  },
 };
 
 export default function HomePage() {

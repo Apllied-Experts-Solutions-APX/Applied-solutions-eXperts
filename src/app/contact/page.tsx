@@ -10,6 +10,10 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: contactPage.seo.title,
   description: contactPage.seo.description,
+
+    alternates: {
+    canonical: "/contact",
+  }
 };
 
 export default function ContactPage() {

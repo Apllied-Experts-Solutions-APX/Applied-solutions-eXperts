@@ -11,6 +11,10 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: solutionsPage.seo.title,
   description: solutionsPage.seo.description,
+
+    alternates: {
+    canonical: "/solutions",
+  },
 };
 
 export default function SolutionsPage() {

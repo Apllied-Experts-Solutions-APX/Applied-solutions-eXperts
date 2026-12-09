@@ -12,6 +12,10 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: workPage.seo.title,
   description: workPage.seo.description,
+
+    alternates: {
+    canonical: "/work",
+  },
 };
 
 export default function WorkPage() {

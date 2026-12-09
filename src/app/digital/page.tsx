@@ -12,6 +12,10 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: digitalPage.seo.title,
   description: digitalPage.seo.description,
+
+    alternates: {
+    canonical: "	/digital",
+  },
 };
 
 export default function DigitalPage() {
